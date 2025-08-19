@@ -289,6 +289,22 @@ Available actions:
 * SIPpeerstatus
 * BridgeList
 * BridgeInfo
+* PJSIPHangup
+* PJSIPNotify
+* PJSIPQualify
+* PJSIPRegister
+* PJSIPShowAors
+* PJSIPShowAuths
+* PJSIPShowContacts
+* PJSIPShowEndpoint
+* PJSIPShowEndpoints
+* PJSIPShowRegistrationInboundContactStatuses
+* PJSIPShowRegistrationsInbound
+* PJSIPShowRegistrationsOutbound
+* PJSIPShowResourceLists
+* PJSIPShowSubscriptionsInbound
+* PJSIPShowSubscriptionsOutbound
+* PJSIPUnregister
 
 Description of all commands and variables they need, you can find at
 https://wiki.asterisk.org/wiki/display/AST/Asterisk+11+AMI+Actions
